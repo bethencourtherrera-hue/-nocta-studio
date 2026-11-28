@@ -277,6 +277,15 @@ nav.scrolled{background:rgba(247,243,232,.94);backdrop-filter:blur(24px);-webkit
 .tst-card figcaption{font-size:.88rem;color:var(--texto-suave);margin-top:auto}
 .tst-card figcaption strong{display:block;color:var(--oliva);font-weight:700;font-size:.95rem}
 
+.tst-stars{color:var(--ocre);letter-spacing:4px;font-size:1rem}
+.tst-card blockquote p+p{margin-top:14px}
+.tst-lead{font-family:var(--f-display);font-size:1.7rem;line-height:1.15;color:var(--oliva)}
+.tst-feat blockquote{font-size:1rem}
+.tst-card figcaption{display:flex;align-items:center;gap:14px}
+.tst-av{width:56px;height:56px;border-radius:50%;object-fit:cover;flex-shrink:0;border:2px solid var(--ocre)}
+.tst-logo{background:#fff;object-fit:contain}
+@media(min-width:800px){.tst-grid.port-tst{grid-template-columns:1.5fr 1fr;align-items:start}}
+
 /* ── WHY NOCTA ───────────────────────────── */
 .why-grid{display:grid;grid-template-columns:1fr;margin-top:48px}
 @media(min-width:768px){.why-grid{grid-template-columns:1fr 1fr}}
@@ -491,14 +500,23 @@ footer{background:var(--oliva);color:var(--crema);padding:56px 24px 120px;z-inde
       </a>
 
     </div>
-    <div class="tst-grid two port-tst">
-      <figure class="tst-card rv">
-        <blockquote>“No quería una página web meramente comercial, sino un espacio que despertase interés, que invitase a detenerse, a curiosear y a descubrir el universo de MirFlores Atelier. Una página en la que la venta estuviese implícita, pero nunca fuese la protagonista. Y lo consiguió.”</blockquote>
-        <figcaption><strong>Miriam</strong>MirFlores Atelier · Floristería, La Palma</figcaption>
+    <div class="tst-grid port-tst">
+      <figure class="tst-card tst-feat rv">
+        <div class="tst-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <blockquote>
+          <p class="tst-lead">“Y por fin llegó Nocta…”</p>
+          <p>No es fácil encontrar a alguien capaz de entender tu sensibilidad artística, tu manera de crear y tu particular forma de entender la estética.</p>
+          <p>Y entonces apareció Diego, quien, con apenas cuatro pinceladas, supo captar a la perfección lo que llevaba tanto tiempo queriendo transmitir.</p>
+          <p>No quería una página web meramente comercial, sino un espacio que despertase interés, que invitase a detenerse, a curiosear y a descubrir el universo de MirFlores Atelier. Una página en la que la venta estuviese implícita, pero nunca fuese la protagonista. <strong>Y lo consiguió.</strong></p>
+          <p>Gracias, Diego, por tu profesionalidad, por tu infinita paciencia con alguien tan exigente como yo en cuestiones estéticas, por escucharme, por entenderme y por saber materializar aquello que, en ocasiones, ni siquiera resulta fácil explicar con palabras.</p>
+          <p>Qué gratificante es encontrar profesionales capaces de interpretar la esencia de otros sin desvirtuarla.”</p>
+        </blockquote>
+        <figcaption><img class="tst-av" src="img/miriam-avatar.jpg" width="56" height="56" loading="lazy" alt="Miriam, de MirFlores Atelier"><span><strong>Miriam</strong>MirFlores Atelier · Floristería, La Palma</span></figcaption>
       </figure>
       <figure class="tst-card rv">
+        <div class="tst-stars" aria-label="5 de 5 estrellas">★★★★★</div>
         <blockquote>“Estoy súper contenta con el servicio que has ofrecido: profesional, es fácil trabajar contigo, siempre disponible y ayudando en todo.”</blockquote>
-        <figcaption><strong>Zonavital</strong>Ortopedia · Breña Alta, La Palma</figcaption>
+        <figcaption><img class="tst-av tst-logo" src="img/zonavital-avatar.jpg" width="56" height="56" loading="lazy" alt="Logo de Zona Vital"><span><strong>Zona Vital</strong>Ortopedia · Breña Alta, La Palma</span></figcaption>
       </figure>
     </div>
     <h3 class="port-group demo">Proyectos de muestra</h3>
