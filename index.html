@@ -373,15 +373,6 @@ footer{background:var(--oliva);color:var(--crema);padding:56px 24px 120px;z-inde
 .hero-sub{display:inline-block;margin-top:14px;font-size:.9rem;color:var(--texto-suave);text-decoration:underline;text-underline-offset:3px}
 @media(min-width:768px){.proc-line{grid-template-columns:repeat(4,1fr)}}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FPRS55HNC4"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'});
-  gtag('js', new Date());
-  gtag('config', 'G-FPRS55HNC4');
-  try { if (localStorage.getItem('nocta-cookies') === 'aceptadas') gtag('consent','update',{'analytics_storage':'granted'}); } catch(e) {}
-</script>
 </head>
 <body>
 
@@ -719,7 +710,7 @@ footer{background:var(--oliva);color:var(--crema);padding:56px 24px 120px;z-inde
   </div>
   <div class="foot-bot">
     <p>© 2026 Nocta Studio</p>
-    <a href="/legal.html">Aviso legal</a>
+    <span style="display:flex;gap:18px;flex-wrap:wrap"><a href="/legal.html">Aviso legal</a><a href="/legal.html#cookies" data-cambiar-cookies>Cambiar cookies</a></span>
   </div>
 </footer>
 
