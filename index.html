@@ -206,15 +206,13 @@ nav.scrolled{background:rgba(247,243,232,.94);backdrop-filter:blur(24px);-webkit
 .port-card:not(.coming):hover .port-img{transform:scale(1.09)}
 .port-overlay{position:absolute;inset:0;z-index:1;background:rgba(56,66,31,.62);transition:background .45s}
 .port-card:not(.coming):hover .port-overlay{background:rgba(56,66,31,.42)}
-/* ── HERO BG IMAGE ─────────────────────────── */
-.hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.04;z-index:0;pointer-events:none;filter:grayscale(100%);mix-blend-mode:multiply}
 
 .port-name{font-family:var(--f-display);font-weight:400;font-size:1.45rem;line-height:1.1;margin-bottom:10px;color:var(--oliva)}
 .port-meta{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:auto;gap:6px 8px}
 .port-sector{font-size:.72rem;font-weight:600;color:var(--texto-suave)}
 .port-link{font-size:.82rem;color:var(--ocre-texto);font-weight:700;display:flex;align-items:center;gap:3px;transition:gap .3s}
 .port-card:not(.coming):hover .port-link{gap:7px}
-.port-badge{background:rgba(56,66,31,.1);color:var(--texto-suave);font-size:.58rem;font-weight:700;letter-spacing:1.5px;padding:3px 8px;border-radius:100px;text-transform:uppercase}
+.port-badge{background:rgba(56,66,31,.1);color:var(--oliva);font-size:.58rem;font-weight:700;letter-spacing:1.5px;padding:3px 8px;border-radius:100px;text-transform:uppercase}
 
 /* ── PORTFOLIO GROUPS ────────────────────── */
 .port-group{display:flex;align-items:center;gap:14px;margin-top:48px;font-size:.8rem;font-weight:700;color:var(--oliva)}
@@ -270,7 +268,7 @@ nav.scrolled{background:rgba(247,243,232,.94);backdrop-filter:blur(24px);-webkit
 .tst-card figcaption{font-size:.88rem;color:var(--texto-suave);margin-top:auto}
 .tst-card figcaption strong{display:block;color:var(--oliva);font-weight:700;font-size:.95rem}
 
-.tst-stars{color:var(--ocre);letter-spacing:4px;font-size:1rem}
+.tst-stars{color:var(--ocre-texto);letter-spacing:4px;font-size:1rem}
 .tst-card blockquote p+p{margin-top:14px}
 .tst-lead{font-family:var(--f-display);font-size:1.7rem;line-height:1.15;color:var(--oliva)}
 .tst-feat blockquote{font-size:1rem}
@@ -424,7 +422,6 @@ footer{background:var(--oliva);color:var(--crema);padding:56px 24px 120px;z-inde
 <section class="hero">
   <div class="hero-bg-n" aria-hidden="true">N</div>
   <div class="hero-orb" aria-hidden="true"></div>
-  <img class="hero-bg-img" src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=1400&q=50" width="1400" height="933" loading="lazy" alt="" aria-hidden="true">
   <div class="hero-content">
     <h1 class="hero-h1">
       <span class="h1-line"><span class="h1-inner">Webs a medida</span></span>
